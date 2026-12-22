@@ -26,7 +26,7 @@ def main() -> None:
     now = datetime.now(timezone.utc)
     ny = now.astimezone(NY)
     print(f"New York: {ny:%Y-%m-%d %H:%M %Z}")
-    print("Spot XAU/USD open:", is_spot_gold_open(now))
+    print("Spot XAU/USD open:" , is_spot_gold_open(now))
     print("Live status: https://fxopenhours.com/is-gold-market-open")
 
 
