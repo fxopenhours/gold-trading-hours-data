@@ -1,0 +1,10 @@
+# Gold Trading Hours Data
+
+> Spot gold and silver hours, LBMA auction times, and COMEX Globex hours published by FxOpenHours.
+
+- Spot XAU/USD and XAG/USD: Sunday 17:00 to Friday 17:00 America/New_York
+- LBMA gold: 10:30 and 15:00 Europe/London
+- LBMA silver: 12:00 Europe/London
+- COMEX GC/SI: Sunday 18:00 to Friday 17:00 ET, halt 17:00-18:00 ET
+- Live: https://fxopenhours.com/gold-trading-hours
+- Dataset: https://github.com/fxopenhours/gold-trading-hours-data
