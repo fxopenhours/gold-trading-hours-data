@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.org/Dataset",
+  "name": "FxOpenHours — Gold and silver trading hours",
+  "description": "Spot XAU/USD and XAG/USD follow the forex week. LBMA auctions and COMEX Globex hours are listed separately.",
+  "version": "2026.12",
+  "lastUpdated": "2026-12-22",
+  "license": "https://opensource.org/licenses/MIT",
+  "source": "https://fxopenhours.com/gold-trading-hours",
+  "spotGold": {
+    "symbol": "XAU/USD",
+    "weekOpen": "Sunday 17:00 America/New_York",
+    "weekClose": "Friday 17:00 America/New_York",
+    "weekend": "Retail spot gold does not trade from Friday 17:00 to Sunday 17:00 New York time.",
+    "page": "https://fxopenhours.com/is-gold-market-open"
+  },
+  "lbmaGold": {
+    "amAuctionLondon": "10:30",
+    "pmAuctionLondon": "15:00",
+    "utcWinter": { "am": "10:30", "pm": "15:00" },
+    "utcSummer": { "am": "09:30", "pm": "14:00" },
+    "page": "https://fxopenhours.com/lbma-gold-fix-times",
+    "source": "https://www.lbma.org.uk/prices-and-data/about-lbma-daily-auction-prices"
+  },
+  "comexGold": {
+    "symbol": "GC",
+    "venue": "CME Globex",
+    "weekOpen": "Sunday 18:00 America/New_York",
+    "weekClose": "Friday 17:00 America/New_York",
+    "dailyHalt": "17:00-18:00 America/New_York",
+    "utcWinter": { "weekOpen": "Sunday 23:00", "dailyHalt": "22:00-23:00", "weekClose": "Friday 22:00" },
+    "utcSummer": { "weekOpen": "Sunday 22:00", "dailyHalt": "21:00-22:00", "weekClose": "Friday 21:00" },
+    "page": "https://fxopenhours.com/comex-gold-trading-hours",
+    "source": "https://www.cmegroup.com/markets/metals/precious/gold-futures.html"
+  },
+  "spotSilver": {
+    "symbol": "XAG/USD",
+    "weekOpen": "Sunday 17:00 America/New_York",
+    "weekClose": "Friday 17:00 America/New_York",
+    "lbmaSilverPriceLondon": "12:00",
+    "page": "https://fxopenhours.com/silver-trading-hours"
+  },
+  "comexSilver": {
+    "symbol": "SI",
+    "venue": "CME Globex",
+    "hours": "Same Globex metals hours as gold: Sunday 18:00 ET to Friday 17:00 ET, daily halt 17:00-18:00 ET."
+  },
+  "liquidityNote": "Spot gold and silver liquidity is usually deepest in London and the London–New York overlap."
+}
